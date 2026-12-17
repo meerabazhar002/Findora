@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Findora – START HERE</title>
+<style>body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:780px;margin:30px auto;padding:0 20px;color:#0f1b33;background:#f8f7ff}
+h1{color:#0b1f3f}h2{color:#0d9488;margin-top:1.6em}code{background:#ece8ff;padding:2px 7px;border-radius:5px}.warn{background:#fef3c7;border:2px solid #b45309;border-radius:10px;padding:14px 18px;color:#78350f}
+.ok{background:#ccfbf1;border-radius:10px;padding:12px 18px}li{margin-bottom:6px}</style></head><body>
+<h1>Findora – START HERE</h1>
+<div class="warn"><b>Do not open <code>frontend/index.html</code> by double-clicking it.</b> Findora is a C++ program that serves the website. Pages opened directly from a file (or from inside the ZIP) have no styles, no data and no buttons that work.</div>
+<h2>Step by step (Windows 11, 64-bit)</h2>
+<ol>
+<li><b>Extract the whole ZIP:</b> right-click <code>Findora.zip</code> → <b>Extract All…</b> (never work from inside the ZIP window).</li>
+<li><b>Install the compiler once</b> (MinGW-w64 g++, GCC 9 or newer) and check <code>g++ --version</code> in a new Command Prompt. Details: <code>docs/WINDOWS_GUIDE.md</code>.</li>
+<li><b>Get SQLite once:</b> double-click <code>setup_sqlite.bat</code> (or copy <code>sqlite3.c</code> and <code>sqlite3.h</code> into <code>third_party\sqlite\</code>).</li>
+<li>Double-click <code>build.bat</code> → wait for <b>SUCCESS: findora.exe was created</b>.</li>
+<li>Double-click <code>run.bat</code> → a black window opens (keep it open) and the browser opens <b>http://localhost:8080</b>.</li>
+</ol>
+<div class="ok"><b>Result:</b> the website appears with the navy hero section, the statistics and the navigation bar. If it looks like plain black text on white, you are not using <code>http://localhost:8080</code>.</div>
+<h2>Demo data</h2>
+<p>By default Findora starts <b>empty</b> (only the admin account exists). For a demonstration with sample reports, set <code>loadSampleData=yes</code> in <code>config\settings.txt</code> (it is created at the first start from <code>settings.example.txt</code>) and run <code>reset_data.bat</code>. Demo data is labelled on the website.</p>
+<p>Full documentation: <code>README.md</code>, <code>docs/WINDOWS_GUIDE.md</code>.</p>
+</body></html>

@@ -1,0 +1,35 @@
+# ---- Build files ----
+findora
+findora.exe
+build/
+*.o
+*.obj
+
+# ---- Local database and uploaded photos (every computer has its own; demo data is created automatically) ----
+data/findora.db
+data/findora.db-journal
+data/uploads/*
+!data/uploads/.gitkeep
+
+# ---- Passwords: created locally from config/settings.example.txt at the first start ----
+config/settings.txt
+
+# ---- Test output ----
+tests/api_results_*.tsv.tmp
+tests/phase1_state.json
+*.log
+
+# ---- Editor / system files ----
+.vscode/
+.vs/
+*.code-workspace
+.idea/
+Thumbs.db
+.DS_Store
+*.zip
+sqlite.zip
+sqlite_tmp/
+
+# ---- Sensitive information ----
+# config/settings.txt (admin password) is ignored above; only the template config/settings.example.txt is uploaded.
+# NOTE: third_party/sqlite/sqlite3.c and sqlite3.h are NOT ignored: commit them once so everybody gets them.
